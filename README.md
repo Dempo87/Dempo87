@@ -1,0 +1,22 @@
+<p align="center">
+  <img src="cabecera.jpg" alt="Dempo Studio87 · Apps que conectan personas" width="100%">
+</p>
+
+## Hola, somos Dempo Studio87 👋
+
+Estudio independiente de apps, juegos y plataformas web. Convertimos ideas en tecnología sencilla que conecta a las personas.
+
+🌐 **Web:** [dempo87.github.io/dempo-studio87-web](https://dempo87.github.io/dempo-studio87-web/)
+✉️ **Contacto:** dempostudio87@gmail.com
+
+### Nuestros desarrollos
+
+| | Proyecto | Qué es | Estado |
+|---|---|---|---|
+| 🏆 | **ClubSorteo** | Sorteos verificables en directo, ligas y torneos para clubes, asociaciones y grupos de amigos | [Web disponible](https://pbl-sorteos.pages.dev) |
+| 🎨 | **Mundo Peque** | Juego educativo para los más pequeños: dibujar, vestir personajes y aprender jugando con su voz | [Próximamente en Google Play](https://play.google.com/store/apps/details?id=com.dempo87.mundopeque) |
+| ➕ | **Lo próximo** | Siempre hay una idea nueva en marcha | En el taller |
+
+### Con qué trabajamos
+
+Android · Web (React, TypeScript, HTML/JS) · Capacitor · Supabase · Firebase · Cloudflare · GitHub Actions
