@@ -8,6 +8,7 @@ Estudio independiente de apps, juegos y plataformas web. Convertimos ideas en te
 
 🌐 **Web:** [dempo87.github.io/dempo-studio87-web](https://dempo87.github.io/dempo-studio87-web/)
 ✉️ **Contacto:** dempostudio87@gmail.com
+📱 **Síguenos:** [Instagram](https://www.instagram.com/dempostudio87) · [YouTube](https://www.youtube.com/@dempostudio87) · [TikTok](https://www.tiktok.com/@dempo.studio87) · [X](https://x.com/DempoStudio87)
 
 ### Nuestros desarrollos
 
