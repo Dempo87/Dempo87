@@ -16,8 +16,9 @@ Estudio independiente de apps, juegos y plataformas web. Convertimos ideas en te
 |---|---|---|---|
 | 🏆 | **ClubSorteo** | Sorteos verificables en directo, ligas y torneos para clubes, asociaciones y grupos de amigos | [Web disponible](https://clubsorteo.pages.dev) |
 | 🎨 | **Mundo Peque** | Juego educativo para los más pequeños: dibujar, vestir personajes y aprender jugando con su voz | [Próximamente en Google Play](https://play.google.com/store/apps/details?id=com.dempo87.mundopeque) |
+| 🗂️ | **Ordenia** | Organiza, renombra y comprime fotos, vídeos y documentos por su fecha real, en tu dispositivo y sin anuncios (Android y Windows) | [Próximamente](https://dempo87.github.io/dempo-studio87-web/ordenia.html) |
 | ➕ | **Lo próximo** | Siempre hay una idea nueva en marcha | En el taller |
 
 ### Con qué trabajamos
 
-Android · Web (React, TypeScript, HTML/JS) · Capacitor · Supabase · Firebase · Cloudflare · GitHub Actions
+Android · Windows · Web (React, TypeScript, HTML/JS) · .NET MAUI · Capacitor · Supabase · Firebase · Cloudflare · GitHub Actions
